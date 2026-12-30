@@ -62,3 +62,6 @@ This project helped me gain practical experience in data visualization, business
 **Internship:** DataX  
 **Task:** Task 2 – Superstore Sales & Profit Analysis  
 **Tool:** Microsoft Power BI
+## Dashboard Preview
+
+![Superstore Dashboard](dashboard.png)
